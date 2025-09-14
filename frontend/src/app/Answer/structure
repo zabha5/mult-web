@@ -1,0 +1,12 @@
+/pages
+ ├─ index.js           → Login page
+ ├─ register.js        → Step 1: User info
+ ├─ register-step2.js  → Step 2: Payment
+ ├─ dashboard.js       → User dashboard
+ ├─ questions/[id].js  → Answer question
+/components
+ ├─ Navbar.js
+ ├─ NotificationBadge.js
+ ├─ QuestionCard.js
+ ├─ InputField.js
+ ├─ Button.js
